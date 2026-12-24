@@ -2,9 +2,9 @@
 
 **Share Knowledge. Study Smarter.**
 
-StudEx is a personal UI/UX design project that explores a mobile platform for exchanging textbooks, lecture notes, summaries, and academic resources among Mutah University students.
+StudEx is a personal UI/UX design project exploring a mobile platform for exchanging textbooks, lecture notes, summaries, and academic resources among Mutah University students.
 
-The project was independently developed after attending a Figma design workshop, as an opportunity to apply the design skills I learned and turn an idea into a complete mobile app concept.
+I independently developed this concept after attending a Figma workshop, applying the design skills I learned to transform an idea into a complete mobile app design.
 
 ## Project Overview
 
@@ -18,17 +18,18 @@ The project was independently developed after attending a Figma design workshop,
 
 University students often need textbooks and academic resources that other students may already have and no longer need.
 
-StudEx explores a simple and organized way for students to discover available resources and exchange them directly with other students, without monetary transactions.
+StudEx aims to make sharing and exchanging these resources easier and more organized by connecting students through a dedicated campus platform, without monetary transactions.
 
 ## Key Features
 
-- **University Email Login:** A university-based sign-in concept for student access.
+- **University Email Login:** A university email-based sign-in concept.
+- **Verified Student Community:** Designed to restrict exchanges to verified students.
 - **Browse Campus Books:** Discover books and academic resources shared by other students.
-- **Book Exchange Requests:** Propose exchanges by offering resources from your own library.
+- **Book Exchange Requests:** Propose an exchange by offering a resource from your own library.
 - **My Library:** Manage personal books, lecture notes, chapters, and summaries.
 - **My Swaps:** Track incoming, outgoing, active, and completed exchange requests.
 - **Meetup Scheduling:** Arrange exchange meetings at public locations on campus.
-- **QR & Manual Code Verification:** Designed verification flows to help students confirm their exchange partner's identity.
+- **QR & Manual Code Verification:** Designed flows to help students verify their exchange partner's identity before exchanging resources.
 
 ## Design Approach
 
@@ -36,45 +37,36 @@ The design focuses on:
 
 - Consistent visual identity and reusable UI components.
 - Clear navigation and structured user flows.
-- Simple, intuitive mobile interfaces.
-- A consistent color palette and typography system.
-- Designing the complete experience from browsing resources to verifying an exchange partner.
+- Simple and intuitive mobile interfaces.
+- Consistent typography and visual hierarchy.
+- A complete user journey, from browsing resources to verifying an exchange partner.
 
 ## Visual Identity
 
-The interface uses a minimal visual identity built around three main colors:
+The interface uses a minimal three-color palette:
 
-| Color | Hex Code |
-|---|---|
-| Burgundy | `#922B38` |
-| Warm Off-White | `#F8F7F4` |
-| Charcoal | `#242424` |
+| Color | Hex Code | Usage |
+|---|---|---|
+| Burgundy | `#6B1D2A` | Actions and headers |
+| Warm Off-White | `#FAF8F5` | Backgrounds |
+| Charcoal | `#242424` | Text and headings |
 
-## studex
+**Typography**
+- Lora – Headlines
+- Inter – Interface text
 
-The complete set of designed screens is available in the [`studex`](./studex/) folder.
+## Design Screenshots
+
+The complete collection of designed screens is available in the [`studex`](./studex/) folder.
 
 ### Full Design Overview
 
 ![StudEx Full Design Overview](./studex/15-overview.png)
 
+## Project Presentation
+
+[View the StudEx Project Presentation (PDF)](./StudEx-Presentation.pdf)
+
 ## Project Scope & Limitations
 
-This project represents the visual design and user experience concept only.
-
-- The screens are static Figma designs.
-- No functional mobile application or backend has been developed.
-- Authentication, exchange requests, and verification flows are design concepts and have not been technically implemented or tested.
-
-## What I Learned
-
-Through this project, I practiced:
-
-- Applying Figma skills to a complete design concept.
-- Planning mobile app screens and user flows.
-- Building a consistent visual identity.
-- Translating a real-world problem into a digital product concept.
-
----
-
-**Designed independently using Figma.**
+This project represents
