@@ -14,6 +14,14 @@ I independently developed this concept after attending a Figma workshop, applyin
 - **Target Audience:** Mutah University Students
 - **Project Status:** Static UI Design Prototype
 
+## Design File
+
+Explore the complete StudEx UI/UX design on Figma.
+
+[View StudEx on Figma](https://www.figma.com/design/VV9Kq8akF4bn6o0GHqKtfo/Studex-%E2%80%93-Mobile-App-Design?node-id=0-1&t=qVMxEuXXj0Iss2pB-1)
+
+*Note: The Figma file contains the visual designs and screen layouts. The project is a static UI design prototype, not a functional application.*
+
 ## The Idea
 
 University students often need textbooks and academic resources that other students may already have and no longer need.
