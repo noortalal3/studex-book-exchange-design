@@ -4,7 +4,7 @@
 
 StudEx is a personal UI/UX design project exploring a mobile platform for exchanging textbooks, lecture notes, summaries, and academic resources among Mutah University students.
 
-I independently developed this concept after attending a Figma workshop, applying the design skills I learned to transform an idea into a complete mobile app design.
+I independently developed this concept after completing a Figma training program, applying the skills I gained to transform an idea into a complete mobile app design.
 
 ## Project Overview
 
